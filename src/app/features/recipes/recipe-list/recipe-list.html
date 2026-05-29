@@ -1,0 +1,22 @@
+<p><strong>Receita ativa:</strong> {{ recipe().name }}</p>
+<p>{{ recipe().description }}</p>
+
+<img
+  [src]="recipe().imgUrl"
+  [attr.alt]="'Imagem da receita ' + recipe().name"
+  width="320"
+/>
+
+<p><strong>Porções:</strong> {{ servings() }}</p>
+
+<h2>Ingredientes ajustados</h2>
+<ul>
+  @for (ingrediente of adjustedIngredients(); track ingrediente.name) {
+    <li>{{ ingrediente.name }}: {{ ingrediente.quantity }} {{ ingrediente.unit }}</li>
+  }
+</ul>
+
+<button type="button" (click)="mostrarReceitaCarbonara()">Mostrar Carbonara</button>
+<button type="button" (click)="mostrarReceitaCaprese()">Mostrar Caprese</button>
+<button type="button" (click)="diminuirPorcoes()">-1 porção</button>
+<button type="button" (click)="aumentarPorcoes()">+1 porção</button>
