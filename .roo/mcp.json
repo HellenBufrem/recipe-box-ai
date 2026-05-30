@@ -1,0 +1,11 @@
+{
+	"mcpServers": {
+		"angular_tutor": {
+			"command": "npx",
+			"args": [
+				"-y",
+				"@mcp-tutor/angular-tutor@latest"
+			]
+		}
+	}
+}

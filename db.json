@@ -1,0 +1,125 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "name": "Spaghetti Carbonara",
+      "description": "Um clássico italiano cremoso e cheio de sabor.",
+      "imgUrl": "https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=900&q=80",
+      "difficulty": "medio",
+      "ingredients": [
+        {
+          "name": "Espaguete",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Guanciale",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "name": "Gema de ovo",
+          "quantity": 4,
+          "unit": "un"
+        },
+        {
+          "name": "Pecorino Romano",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "name": "Pimenta-do-reino",
+          "quantity": 1,
+          "unit": "colher de chá"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Salada Caprese",
+      "description": "Receita leve com tomate, mozzarella e manjericao fresco.",
+      "imgUrl": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=900&q=80",
+      "difficulty": "facil",
+      "ingredients": [
+        {
+          "name": "Tomate",
+          "quantity": 4,
+          "unit": "un"
+        },
+        {
+          "name": "Mozzarella fresca",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "name": "Manjericao",
+          "quantity": 1,
+          "unit": "molho"
+        },
+        {
+          "name": "Azeite de oliva",
+          "quantity": 2,
+          "unit": "colher de sopa"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Bolo de Cenoura",
+      "description": "Bolo fofinho de cenoura com uma deliciosa cobertura de chocolate.",
+      "imgUrl": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=900&q=80",
+      "difficulty": "medio",
+      "ingredients": [
+        {
+          "name": "Cenoura",
+          "quantity": 3,
+          "unit": "un"
+        },
+        {
+          "name": "Óleo",
+          "quantity": 1,
+          "unit": "xícara"
+        },
+        {
+          "name": "Ovo",
+          "quantity": 3,
+          "unit": "un"
+        },
+        {
+          "name": "Açúcar",
+          "quantity": 2,
+          "unit": "xícaras"
+        },
+        {
+          "name": "Farinha de trigo",
+          "quantity": 2,
+          "unit": "xícaras"
+        },
+        {
+          "name": "Fermento em pó",
+          "quantity": 1,
+          "unit": "colher de sopa"
+        },
+        {
+          "name": "Chocolate em pó",
+          "quantity": 1,
+          "unit": "xícara"
+        },
+        {
+          "name": "Manteiga",
+          "quantity": 1,
+          "unit": "colher de sopa"
+        }
+      ]
+    },
+    {
+      "name": "bolo de cenoura",
+      "description": "Bolo fofinho",
+      "imgUrl": "https://s2-receitas.glbimg.com/uPaa4DqJ3jIyee1w_KHQhVimQWk=/0x0:5472x3648/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_1f540e0b94d8437dbbc39d567a1dee68/internal_photos/bs/2022/2/z/wnk5GRQxS3BPlCBik1qA/bolo-de-cenoura-com-ganache1.jpg",
+      "difficulty": "facil",
+      "ingredients": [],
+      "id": "ww-ZI0z2EZU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

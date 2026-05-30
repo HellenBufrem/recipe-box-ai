@@ -5,9 +5,10 @@ export interface Ingredient {
 }
 
 export interface RecipeModel {
-  id: number;
+  id: string | number;
   name: string;
   description: string;
   imgUrl: string;
   ingredients: Ingredient[];
+  difficulty?: string;
 }
